@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learning Dashboard</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Playfair Display", serif;
+      }
+    </style>
+  </head>
+
+  <body class="bg-[#FAF7F2] text-[#4B3F3F]">
+    <!-- HEADER -->
+    <header
+      class="flex justify-between items-center px-6 py-4 bg-white shadow-sm border-b border-[#EDE7E3]"
+    >
+      <h1 class="text-2xl font-bold flex items-center gap-2">
+        <i data-lucide="book-open" class="w-6 h-6 text-[#6B4F4F]"></i>
+        Learning Dashboard
+      </h1>
+
+      <button
+        class="flex items-center gap-2 bg-[#6B4F4F] text-white px-4 py-2 rounded-lg hover:bg-[#5a4242] transition"
+      >
+        <i data-lucide="bell" class="w-4 h-4"></i>
+        Notifications
+      </button>
+    </header>
+
+    <!-- MAIN -->
+    <main class="p-6 grid gap-6 md:grid-cols-2">
+      <!-- PROGRESS -->
+      <section
+        class="bg-white p-6 rounded-2xl shadow-sm border border-[#EDE7E3]"
+      >
+        <h2 class="text-xl font-semibold mb-2 flex items-center gap-2">
+          <i data-lucide="bar-chart-2" class="w-5 h-5 text-[#6B4F4F]"></i>
+          Progress Overview
+        </h2>
+        <p class="text-[#8B7E7E]">2 courses active, 1 due this week.</p>
+      </section>
+
+      <!-- CONTINUE -->
+      <section
+        class="bg-white p-6 rounded-2xl shadow-sm border border-[#EDE7E3] md:col-span-2"
+      >
+        <h2 class="text-xl font-semibold mb-4 flex items-center gap-2">
+          <i data-lucide="play-circle" class="w-5 h-5 text-[#6B4F4F]"></i>
+          Continue Learning
+        </h2>
+
+        <div class="grid gap-4 md:grid-cols-2">
+          <article
+            class="border border-[#EDE7E3] p-4 rounded-xl hover:shadow-md transition"
+          >
+            <div class="flex items-center gap-2 mb-1">
+              <i data-lucide="edit-3" class="w-4 h-4 text-[#D6A77A]"></i>
+              <h3 class="text-lg font-semibold">UX Writing Basics</h3>
+            </div>
+            <p class="text-[#8B7E7E] text-sm mb-3">Lesson 5 of 12</p>
+
+            <button
+              class="flex items-center gap-1 bg-[#D6A77A] text-white px-3 py-1 rounded-md hover:bg-[#c4956b]"
+            >
+              <i data-lucide="play" class="w-4 h-4"></i>
+              Resume
+            </button>
+          </article>
+
+          <article
+            class="border border-[#EDE7E3] p-4 rounded-xl hover:shadow-md transition"
+          >
+            <div class="flex items-center gap-2 mb-1">
+              <i data-lucide="layout" class="w-4 h-4 text-[#D6A77A]"></i>
+              <h3 class="text-lg font-semibold">Design Systems</h3>
+            </div>
+            <p class="text-[#8B7E7E] text-sm mb-3">Lesson 3 of 8</p>
+
+            <button
+              class="flex items-center gap-1 bg-[#D6A77A] text-white px-3 py-1 rounded-md hover:bg-[#c4956b]"
+            >
+              <i data-lucide="play" class="w-4 h-4"></i>
+              Resume
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- TASKS -->
+      <section
+        class="bg-white p-6 rounded-2xl shadow-sm border border-[#EDE7E3] md:col-span-2"
+      >
+        <h2 class="text-xl font-semibold mb-4 flex items-center gap-2">
+          <i data-lucide="check-circle" class="w-5 h-5 text-[#6B4F4F]"></i>
+          Upcoming Tasks
+        </h2>
+
+        <ul class="space-y-2 text-[#4B3F3F]">
+          <li
+            class="flex items-center gap-2 bg-[#F3EEEA] p-3 rounded-lg hover:bg-[#E8E0DA] transition"
+          >
+            <i data-lucide="clipboard-list" class="w-4 h-4 text-[#6B4F4F]"></i>
+            Quiz: Accessibility Basics
+          </li>
+
+          <li
+            class="flex items-center gap-2 bg-[#F3EEEA] p-3 rounded-lg hover:bg-[#E8E0DA] transition"
+          >
+            <i data-lucide="pen-tool" class="w-4 h-4 text-[#6B4F4F]"></i>
+            Project: Travel App Wireframe
+          </li>
+
+          <li
+            class="flex items-center gap-2 bg-[#F3EEEA] p-3 rounded-lg hover:bg-[#E8E0DA] transition"
+          >
+            <i data-lucide="users" class="w-4 h-4 text-[#6B4F4F]"></i>
+            Peer Review: Checkout Flow
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
